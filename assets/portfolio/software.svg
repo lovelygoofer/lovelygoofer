@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300">
+<rect width="720" height="300" fill="#e9e6dc"/><rect x="38" y="30" width="644" height="240" rx="13" fill="#f8f6ef" stroke="#d1cec2"/>
+<circle cx="60" cy="51" r="5" fill="#b8b5a9"/><circle cx="78" cy="51" r="5" fill="#b8b5a9"/><circle cx="96" cy="51" r="5" fill="#b8b5a9"/>
+<rect x="60" y="76" width="126" height="174" rx="5" fill="#dce0d2"/><rect x="78" y="96" width="84" height="9" rx="4" fill="#7c866e"/><rect x="78" y="119" width="66" height="6" rx="3" fill="#b1b7a5"/><rect x="78" y="137" width="75" height="6" rx="3" fill="#b1b7a5"/><rect x="78" y="155" width="56" height="6" rx="3" fill="#b1b7a5"/>
+<rect x="208" y="76" width="452" height="74" rx="7" fill="#eeece4"/><rect x="230" y="96" width="172" height="11" rx="5" fill="#4b5146"/><rect x="230" y="119" width="260" height="7" rx="3" fill="#c4c2b7"/>
+<rect x="208" y="166" width="215" height="84" rx="7" fill="#dce0d2"/><rect x="442" y="166" width="218" height="84" rx="7" fill="#e7d9ca"/><path d="M230 226 L270 203 L307 215 L350 185 L400 198" fill="none" stroke="#77836d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="350" cy="185" r="5" fill="#77836d"/>
+<text x="60" y="286" font-family="Georgia,serif" font-size="13" fill="#55594f" letter-spacing="3">SOFTWARE / DIGITAL BUILDS</text></svg>

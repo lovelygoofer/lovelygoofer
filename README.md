@@ -3,7 +3,7 @@
 <p align="center">
   student · builder · curious learner
   <br />
-  I like making things, understanding how they work, and collecting interesting questions along the way.
+  Vietnam-based, High School for the Gifted, VNU-HCM
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 ### Currently exploring
 
-Software development · electronics & robotics · piano · effective learning · research
+software development · electronics & robotics · piano · effective learning · astronomy 
 
 ---
 

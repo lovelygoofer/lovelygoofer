@@ -13,15 +13,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lovelygoofer/Framecraft">
-    <img src="assets/portfolio/software.svg" width="32.8%" alt="Software and digital projects — view FrameCraft" />
-  </a><a href="https://github.com/lovelygoofer/esp32-study-tracker">
-    <img src="assets/portfolio/hardware.svg" width="32.8%" alt="Hardware and electronics projects — view ESP32 Study Tracker" />
-  </a><img src="assets/portfolio/curiosity.svg" width="32.8%" alt="Music, research and creative interests" />
-</p>
-
-<p align="center">
-  <sub>SOFTWARE &nbsp; / &nbsp; HARDWARE &nbsp; / &nbsp; EVERYTHING ELSE</sub>
+  <a href="https://www.pexels.com/photo/aurora-borealis-1938351/">
+    <img src="https://images.pexels.com/photos/1938351/pexels-photo-1938351.jpeg?cs=srgb&dl=pexels-tobiasbjorkli-1938351.jpg&fm=jpg" width="100%" alt="Green aurora borealis sweeping over a snowy mountain landscape at night" />
+  </a>
+  <sub>PHOTO BY <a href="https://www.pexels.com/@tobiasbjorkli/">TOBIAS BJØRKLI</a> / PEXELS</sub>
 </p>
 
 ---

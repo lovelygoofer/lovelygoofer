@@ -7,21 +7,17 @@
 </p>
 
 <p align="center">
-  <a href="https://lovelygoofer.github.io/"><strong>Explore my portfolio ↗</strong></a>
-  &nbsp;·&nbsp;
   <a href="https://github.com/lovelygoofer">GitHub</a>
   &nbsp;·&nbsp;
   <a href="https://www.youtube.com/@lovelygoofer">YouTube</a>
 </p>
 
 <p align="center">
-  <a href="https://lovelygoofer.github.io/">
-    <img src="assets/portfolio/software.svg" width="32.8%" alt="Software and digital projects" />
-  </a><a href="https://lovelygoofer.github.io/">
-    <img src="assets/portfolio/hardware.svg" width="32.8%" alt="Hardware and electronics projects" />
-  </a><a href="https://lovelygoofer.github.io/">
-    <img src="assets/portfolio/curiosity.svg" width="32.8%" alt="Music, research and creative interests" />
-  </a>
+  <a href="https://github.com/lovelygoofer/Framecraft">
+    <img src="assets/portfolio/software.svg" width="32.8%" alt="Software and digital projects — view FrameCraft" />
+  </a><a href="https://github.com/lovelygoofer/esp32-study-tracker">
+    <img src="assets/portfolio/hardware.svg" width="32.8%" alt="Hardware and electronics projects — view ESP32 Study Tracker" />
+  </a><img src="assets/portfolio/curiosity.svg" width="32.8%" alt="Music, research and creative interests" />
 </p>
 
 <p align="center">
@@ -44,8 +40,6 @@ Software development · electronics & robotics · piano · effective learning ·
 ---
 
 <p align="center">
-  <a href="https://lovelygoofer.github.io/">Personal website</a>
-  &nbsp;·&nbsp;
   <a href="https://www.youtube.com/@lovelygoofer">YouTube</a>
   &nbsp;·&nbsp;
   Discord: <code>lovelygoofer</code>

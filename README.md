@@ -12,13 +12,6 @@
   <a href="https://www.youtube.com/@lovelygoofer">YouTube</a>
 </p>
 
-<p align="center">
-  <a href="https://www.pexels.com/photo/aurora-borealis-1938351/">
-    <img src="https://images.pexels.com/photos/1938351/pexels-photo-1938351.jpeg?cs=srgb&dl=pexels-tobiasbjorkli-1938351.jpg&fm=jpg" width="100%" alt="Green aurora borealis sweeping over a snowy mountain landscape at night" />
-  </a>
-  <sub>PHOTO BY <a href="https://www.pexels.com/@tobiasbjorkli/">TOBIAS BJØRKLI</a> / PEXELS</sub>
-</p>
-
 ---
 
 ### Things I've been building

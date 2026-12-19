@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300">
+<rect width="720" height="300" fill="#e9e2d8"/><rect x="42" y="34" width="636" height="232" rx="10" fill="#f6f1e8" stroke="#d8cfc1"/>
+<path d="M92 203 C158 94 218 94 284 203 S410 312 476 203 S602 94 650 174" fill="none" stroke="#9b9d82" stroke-width="3"/>
+<circle cx="174" cy="143" r="54" fill="#d7c6ae"/><circle cx="174" cy="143" r="40" fill="#eee3d1"/><path d="M152 144 Q174 119 196 144 Q174 169 152 144Z" fill="#79816c"/>
+<rect x="304" y="83" width="146" height="112" rx="4" fill="#d9d7c9" transform="rotate(-5 304 83)"/><path d="M324 166 L351 126 L375 149 L405 111 L431 165" fill="none" stroke="#79816c" stroke-width="4"/>
+<rect x="492" y="93" width="104" height="112" rx="3" fill="#c9a78c" transform="rotate(7 492 93)"/><path d="M514 121 L575 121 M514 143 L565 143 M514 165 L570 165" stroke="#f5eadb" stroke-width="4" stroke-linecap="round"/>
+<text x="60" y="286" font-family="Georgia,serif" font-size="13" fill="#55594f" letter-spacing="3">MUSIC / RESEARCH / CURIOSITY</text></svg>

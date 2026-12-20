@@ -14,16 +14,25 @@
 
 ---
 
-### Things I've been building
+## Hardware
 
-- **[FrameCraft](https://github.com/lovelygoofer/Framecraft)** — a practice space for learning video-editing workflows and shortcuts.
-- **[Untitled Uni Tutor](https://github.com/lovelygoofer/untitled-uni-tutor)** — a local-first workspace for organizing open university coursework.
-- **[ESP32 Study Tracker](https://github.com/lovelygoofer/esp32-study-tracker)** — a desk companion for tracking study sessions with an ESP32.
-- **[Lyrics Displayer](https://github.com/lovelygoofer/lyrics-displayer)** — a synchronized lyrics display built around an Arduino LCD.
+Projects involving microcontrollers, electronics, and physical computing.
+
+- **[ESP32 Study Tracker](https://github.com/lovelygoofer/esp32-study-tracker)** — an ESP32-based RFID desk device that tracks study sessions and syncs records over Wi-Fi.
+- **[Arduino Lyrics Displayer](https://github.com/lovelygoofer/lyrics-displayer)** — an Arduino LCD project that displays timed song lyrics, with a browser tool that generates uploadable sketches.
+
+## Software
+
+Applications and tools built to explore ideas and solve practical problems.
+
+- **Principia Learn Studio** *(private repository)* — a science-video creation studio for building animated explainers, narration, and finished video exports.
+- **[Untitled Uni Tutor](https://github.com/lovelygoofer/untitled-uni-tutor)** — a local-first academic workspace for importing MIT OpenCourseWare courses, organizing coursework, and exploring explainable AI-assisted grading.
+
+---
 
 ### Currently exploring
 
-software development · electronics & robotics · piano · effective learning · astronomy 
+software development · electronics & robotics · piano · effective learning · astronomy
 
 ---
 
